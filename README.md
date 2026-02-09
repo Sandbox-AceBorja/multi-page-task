@@ -1,36 +1,73 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Blue River – Multi Page Site Task
 
-## Getting Started
+This project is a simple multi-page website built using **Next.js**, **TypeScript**, and **Tailwind CSS**.  
+The goal is to demonstrate clean structure, scalability, and clarity rather than visual design.
 
-First, run the development server:
+---
+
+## Project Structure
+
+src/
+├─ app/
+│ ├─ layout.tsx # Shared layout (header, footer)
+│ ├─ page.tsx # Homepage (/)
+│ └─ about/
+│ └─ page.tsx # Secondary page (/about)
+├─ components/ # Reusable UI components
+└─ styles/ # Global styles
+
+- The `app` directory uses Next.js App Router.
+- Each folder inside `app` represents a route.
+- Shared UI is handled in `layout.tsx`.
+
+---
+
+## Running the Project Locally
+
+1. Install dependencies:
+
+```bash
+npm install
+```
+
+2. Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+3. Open the browser:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Deployment
 
-## Learn More
+The project can be deployed easily using platforms such as Vercel or Netlify.
 
-To learn more about Next.js, take a look at the following resources:
+For Vercel:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Push the repository to GitHub
+- Import the project in Vercel
+- Use default Next.js settings
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Adding New Pages
 
-## Deploy on Vercel
+To add a new page:
+Create a new folder inside src/app
+Add a page.tsx file inside it
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Example:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+src/app/contact/page.tsx
+```
+
+This automatically creates a new route at:
+
+```bash
+/contact
+```
+
+This approach keeps the project consistent and scalable.
