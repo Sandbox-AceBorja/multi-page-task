@@ -7,18 +7,22 @@ The goal is to demonstrate clean structure, scalability, and clarity rather than
 
 ## Project Structure
 
+```
 src/
-├─ app/
-│ ├─ layout.tsx # Shared layout (header, footer)
-│ ├─ page.tsx # Homepage (/)
-│ └─ about/
-│ └─ page.tsx # Secondary page (/about)
-├─ components/ # Reusable UI components
-└─ styles/ # Global styles
+├── app/
+│   ├── layout.tsx          # Shared layout (header, footer)
+│   ├── page.tsx            # Homepage (/)
+│   └── about/
+│       └── page.tsx        # Secondary page (/about)
+├── components/             # Reusable UI components
+└── styles/                 # Global styles
+```
 
-- The `app` directory uses Next.js App Router.
-- Each folder inside `app` represents a route.
-- Shared UI is handled in `layout.tsx`.
+**Key Points:**
+
+- The `app` directory uses Next.js App Router
+- Each folder inside `app` represents a route
+- Shared UI is handled in `layout.tsx`
 
 ---
 
@@ -42,6 +46,8 @@ npm run dev
 http://localhost:3000
 ```
 
+---
+
 ## Deployment
 
 The project can be deployed easily using platforms such as Vercel or Netlify.
@@ -51,6 +57,8 @@ For Vercel:
 - Push the repository to GitHub
 - Import the project in Vercel
 - Use default Next.js settings
+
+---
 
 ## Adding New Pages
 
