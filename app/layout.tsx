@@ -20,9 +20,12 @@ export default function RootLayout({
             <Link href='/' className='hover:underline'>
               Home
             </Link>
-            <a href='/about' className='hover:underline'>
+            <Link href='/about' className='hover:underline'>
               About
-            </a>
+            </Link>
+            <Link href='/contact' className='hover:underline'>
+              Contact
+            </Link>
           </nav>
         </header>
 

@@ -62,8 +62,10 @@ For Vercel:
 
 ## Adding New Pages
 
+New pages are created using Next.js App Router’s folder-based routing.
+
 To add a new page:
-Create a new folder inside src/app
+Create a new folder (eg. contact) inside src/app
 Add a page.tsx file inside it
 
 Example:
@@ -72,10 +74,24 @@ Example:
 src/app/contact/page.tsx
 ```
 
-This automatically creates a new route at:
+This automatically maps and creates a new route at:
 
 ```bash
 /contact
+```
+
+Then add the Contact <Link> to the nav bar and
+
+```bash
+<Link href='/contact' className='hover:underline'>
+    Contact
+</Link>
+```
+
+or
+
+```bash
+<a href="/contact" className='hover:underline'>Contact</a>
 ```
 
 This approach keeps the project consistent and scalable.
